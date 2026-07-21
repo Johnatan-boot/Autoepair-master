@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --color-primary: #FF4D00;
+  --color-dark-bg: #0C0C0C;
+  --color-dark-card: #111111;
+  --color-dark-highlight: #151515;
+}
+
+/* Custom styles for high-fidelity Editorial look */
+input, select, textarea {
+  background-color: #111111;
+  border: 1px solid #222222;
+  color: #FFFFFF;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #FF4D00;
+  box-shadow: 0 0 0 1px #FF4D00;
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0C0C0C;
+}
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF4D00;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "AutoRepair Master",
+  "description": "SaaS completo de gestão para oficinas mecânicas com assistente de diagnóstico IA integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
